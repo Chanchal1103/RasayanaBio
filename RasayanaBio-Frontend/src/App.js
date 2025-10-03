@@ -13,7 +13,7 @@ import Checkout from './pages/Checkout';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Profile from './pages/Profile';
-1234567
+
 import Orders from './pages/Orders';
 import OrderDetail from './pages/OrderDetail';
 import About from './pages/About';
